@@ -3083,3 +3083,316 @@ match_id,gameweek,team,player_id,player_name,position,minutes,goals,assists,clea
 94,10,Fulham,650,David Affengruber,Defender,90,0,0,0,2,13
 91,10,Coventry,655,Yann Gboho,Midfielder,72,1,0,0,8,33
 91,10,Coventry,656,Stephen Mfuni,Defender,90,0,0,0,1,5
+107,11,Arsenal,1,David Raya Martín,Goalkeeper,69,0,0,0,1,5
+107,11,Arsenal,2,Kepa Arrizabalaga Revuelta,Goalkeeper,20,0,0,0,1,4
+107,11,Arsenal,4,Gabriel dos Santos Magalhães,Defender,90,0,0,0,1,5
+107,11,Arsenal,5,Jurriën Timber,Defender,90,0,0,0,1,8
+107,11,Arsenal,7,Myles Lewis-Skelly,Midfielder,20,0,0,0,1,5
+107,11,Arsenal,8,Riccardo Calafiori,Defender,90,0,0,0,1,4
+107,11,Arsenal,13,Declan Rice,Midfielder,90,0,0,0,3,12
+107,11,Arsenal,14,Eberechi Eze,Midfielder,69,1,0,0,10,35
+107,11,Arsenal,15,Martin Ødegaard,Midfielder,90,0,1,0,5,24
+107,11,Arsenal,16,Noni Madueke,Midfielder,90,1,0,0,8,32
+107,11,Arsenal,17,Mikel Merino Zazón,Midfielder,1,0,0,0,1,3
+110,11,Everton,21,Christian Nørgaard,Midfielder,5,0,0,0,1,3
+107,11,Arsenal,25,Viktor Gyökeres,Forward,1,0,0,0,0,-2
+107,11,Arsenal,26,Kai Havertz,Forward,90,0,1,0,5,20
+104,11,Chelsea,28,Emiliano Martínez Romero,Goalkeeper,90,0,0,0,1,4
+107,11,Arsenal,31,Ezri Konsa Ngoyo,Defender,90,0,0,0,1,15
+102,11,Aston Villa,34,Pau Torres,Defender,90,0,0,1,7,28
+102,11,Aston Villa,36,Ian Maatsen,Defender,90,0,0,1,5,27
+104,11,Chelsea,40,Morgan Rogers,Midfielder,90,0,1,0,5,14
+102,11,Aston Villa,41,Emiliano Buendía Stati,Midfielder,59,0,0,0,1,8
+105,11,Crystal Palace,42,Evann Guessand,Midfielder,11,0,0,0,1,4
+109,11,Man United,43,Youri Tielemans,Midfielder,64,0,0,0,4,18
+102,11,Aston Villa,45,John McGinn,Midfielder,30,0,0,0,1,7
+102,11,Aston Villa,46,Ross Barkley,Midfielder,17,0,0,0,1,3
+102,11,Aston Villa,47,Boubacar Kamara,Midfielder,90,0,0,1,3,13
+102,11,Aston Villa,52,Alysson Edward Franco da Rocha dos Santos,Midfielder,90,0,0,1,3,15
+102,11,Aston Villa,53,Johan Manzambi,Midfielder,59,0,0,0,1,13
+103,11,Bournemouth,57,Đorđe Petrović,Goalkeeper,90,0,0,1,6,25
+103,11,Bournemouth,60,James Hill,Defender,90,0,1,1,14,40
+103,11,Bournemouth,61,Adrien Truffert,Defender,90,0,0,1,6,26
+103,11,Bournemouth,62,Bafodé Diakité,Defender,3,0,0,0,1,5
+103,11,Bournemouth,64,Adam Smith,Defender,86,0,0,1,6,30
+103,11,Bournemouth,67,Rayan Vitor Simplício Rocha,Midfielder,89,0,0,1,3,7
+103,11,Bournemouth,68,Marcus Tavernier,Midfielder,90,0,1,1,8,39
+103,11,Bournemouth,69,Alex Scott,Midfielder,21,0,0,0,0,3
+103,11,Bournemouth,70,Justin Kluivert,Midfielder,68,1,0,1,9,35
+103,11,Bournemouth,71,Lewis Cook,Midfielder,21,0,0,0,1,2
+103,11,Bournemouth,72,Ben Gannon-Doak,Midfielder,1,0,0,0,1,3
+103,11,Bournemouth,73,Tyler Adams,Midfielder,68,0,0,1,3,13
+103,11,Bournemouth,75,Ryan Christie,Midfielder,68,0,0,1,3,13
+103,11,Bournemouth,78,Junior Kroupi,Midfielder,21,0,0,0,1,1
+103,11,Bournemouth,79,Francisco Evanilson de Lima Barbosa,Forward,90,1,0,1,6,32
+110,11,Brentford,82,Caoimhín Kelleher,Goalkeeper,90,0,0,1,6,29
+110,11,Brentford,85,Sepp van den Berg,Defender,90,0,0,1,6,28
+110,11,Brentford,86,Keane Lewis-Potter,Midfielder,73,2,0,1,16,54
+110,11,Brentford,87,Kristoffer Ajer,Defender,90,0,0,1,6,26
+110,11,Brentford,88,Michael Kayode,Defender,90,0,0,1,6,16
+105,11,Coventry,91,Ethan Pinnock,Defender,90,0,0,0,3,5
+110,11,Brentford,94,Kevin Schade,Midfielder,24,0,0,0,1,3
+110,11,Brentford,95,Dango Ouattara,Midfielder,65,0,0,1,3,7
+110,11,Brentford,96,Mikkel Damsgaard,Midfielder,90,0,0,1,3,27
+110,11,Brentford,97,Mathias Jensen,Midfielder,16,0,1,0,4,18
+110,11,Brentford,98,Vitaly Janelt,Midfielder,81,1,0,1,10,38
+110,11,Brentford,100,Fábio Freitas Gouveia Carvalho,Midfielder,9,1,0,0,6,24
+104,11,Chelsea,101,Jordan Henderson,Midfielder,68,0,0,0,2,10
+110,11,Brentford,102,Yehor Yarmoliuk,Midfielder,73,0,0,1,3,21
+105,11,Coventry,104,Frank Onyeka,Midfielder,19,0,0,0,1,6
+110,11,Brentford,105,Jaidon Anthony,Midfielder,80,0,2,1,10,32
+110,11,Brentford,108,Callum Wilson,Forward,90,0,0,1,2,11
+108,11,Brighton,109,Bart Verbruggen,Goalkeeper,90,0,0,0,2,15
+105,11,Coventry,110,Carl Rushworth,Goalkeeper,90,0,0,0,2,14
+106,11,Tottenham,112,Jan Paul van Hecke,Defender,90,0,0,1,6,24
+108,11,Brighton,113,Ferdi Kadıoğlu,Defender,10,0,0,0,0,-5
+108,11,Brighton,114,Olivier Boscagli,Defender,66,0,0,1,7,25
+108,11,Brighton,115,Maxim De Cuyper,Defender,90,0,0,0,1,10
+108,11,Brighton,116,Lewis Dunk,Defender,90,0,0,0,1,9
+108,11,Brighton,119,João Pedro Loureiro da Costa,Defender,88,0,0,0,-2,-3
+108,11,Brighton,122,Yankuba Minteh,Midfielder,23,0,0,0,1,2
+108,11,Brighton,123,Jack Hinshelwood,Midfielder,23,0,0,0,1,4
+108,11,Brighton,124,Pascal Groß,Midfielder,90,0,0,0,4,24
+108,11,Brighton,125,Georginio Rutter,Forward,66,0,0,1,2,11
+108,11,Brighton,127,Diego Gómez Amarilla,Midfielder,79,0,0,1,3,14
+108,11,Brighton,129,Yasin Ayari,Midfielder,66,0,0,1,3,12
+104,11,Chelsea,136,Danny Welbeck,Forward,26,0,0,0,1,2
+108,11,Brighton,138,Charalampos Kostoulas,Forward,23,0,0,0,1,3
+104,11,Chelsea,144,Malo Gusto,Defender,17,0,0,0,1,2
+104,11,Chelsea,145,Wesley Fofana,Defender,90,0,0,0,2,4
+104,11,Chelsea,149,Levi Samuels Colwill,Defender,90,0,0,0,0,0
+104,11,Chelsea,151,Josh Acheampong,Defender,72,0,0,0,1,-4
+105,11,Crystal Palace,153,Axel Disasi,Defender,90,0,0,0,1,13
+104,11,Chelsea,154,Cole Palmer,Midfielder,90,0,0,0,2,18
+101,11,Man City,155,Enzo Fernández,Midfielder,5,0,0,0,1,2
+104,11,Chelsea,156,Pedro Lomba Neto,Midfielder,26,0,0,0,1,6
+104,11,Chelsea,157,Estêvão Almeida de Oliveira Gonçalves,Midfielder,63,0,0,0,2,12
+104,11,Chelsea,159,Moisés Caicedo Corozo,Midfielder,21,0,0,0,1,6
+104,11,Chelsea,161,Roméo Lavia,Midfielder,90,0,0,0,1,18
+109,11,Man United,162,Andrey Nascimento dos Santos,Midfielder,3,0,0,0,1,3
+104,11,Chelsea,164,Geovany Quenda,Midfielder,17,0,0,0,1,9
+102,11,Aston Villa,166,Nicolas Jackson,Forward,72,0,0,1,2,8
+103,11,Nott'm Forest,167,Liam Delap,Forward,90,0,0,0,1,2
+104,11,Chelsea,170,Emmanuel Emegha,Forward,63,1,0,0,8,31
+105,11,Coventry,173,Bobby Thomas,Defender,90,0,0,0,3,12
+105,11,Coventry,175,Milan van Ewijk,Defender,90,0,0,0,1,1
+105,11,Coventry,183,Jack Rudoni,Midfielder,90,0,2,0,10,41
+105,11,Coventry,184,Matt Grimes,Midfielder,70,0,0,0,1,13
+105,11,Coventry,185,Tatsuhiro Sakamoto,Midfielder,90,1,0,0,7,28
+105,11,Coventry,188,Victor Torp,Midfielder,70,0,0,0,2,13
+105,11,Coventry,194,Brandon Thomas-Asante,Forward,20,0,1,0,4,11
+105,11,Crystal Palace,198,Dean Henderson,Goalkeeper,90,0,0,0,2,8
+103,11,Nott'm Forest,201,Daniel Muñoz Mejía,Defender,81,0,0,0,0,0
+105,11,Crystal Palace,202,Chris Richards,Defender,90,0,0,0,3,7
+105,11,Crystal Palace,203,Jaydee Canvot,Defender,17,0,0,0,1,0
+105,11,Crystal Palace,204,Tyrick Mitchell,Defender,90,0,0,0,1,3
+110,11,Everton,209,Brennan Johnson,Midfielder,21,0,0,0,1,3
+105,11,Crystal Palace,210,Adam Wharton,Midfielder,90,0,0,0,1,10
+105,11,Crystal Palace,211,Yéremy Pino Santos,Midfielder,78,1,1,0,12,46
+105,11,Crystal Palace,213,Jefferson Lerma Solís,Midfielder,17,0,0,0,1,2
+105,11,Crystal Palace,214,Daichi Kamada,Midfielder,90,0,0,0,2,13
+105,11,Crystal Palace,222,Jørgen Strand Larsen,Forward,78,1,1,0,10,38
+105,11,Crystal Palace,224,Eddie Nketiah,Forward,11,0,0,0,1,3
+110,11,Everton,226,Jordan Pickford,Goalkeeper,90,0,0,0,1,1
+110,11,Everton,229,James Tarkowski,Defender,39,0,0,0,-4,-22
+110,11,Everton,230,Jarrad Branthwaite,Defender,90,0,0,0,2,-4
+110,11,Everton,231,Michael Keane,Defender,21,0,0,0,1,1
+110,11,Everton,232,Jake O'Brien,Defender,90,0,0,0,2,-4
+110,11,Everton,233,Vitalii Mykolenko,Defender,90,0,0,0,1,-9
+110,11,Everton,236,Kiernan Dewsbury-Hall,Midfielder,68,0,0,0,2,7
+101,11,Man City,237,Iliman Ndiaye,Midfielder,77,0,0,0,2,14
+110,11,Everton,238,Jack Grealish,Midfielder,45,0,0,0,1,8
+110,11,Everton,239,James Garner,Midfielder,84,0,0,0,4,22
+108,11,Hull,240,Tim Iroegbunam,Midfielder,44,0,0,0,1,11
+105,11,Crystal Palace,241,Dwight McNeil,Midfielder,88,0,0,0,0,14
+110,11,Everton,242,Tyrique George,Midfielder,45,0,0,0,1,5
+110,11,Everton,244,Harrison Armstrong,Midfielder,90,0,0,0,2,12
+110,11,Everton,246,Merlin Röhl,Midfielder,68,0,0,0,2,13
+110,11,Everton,247,Hayden Hackney,Midfielder,21,0,0,0,1,4
+110,11,Everton,249,Thierno Barry,Forward,68,0,0,0,2,3
+101,11,Fulham,250,Bernd Leno,Goalkeeper,90,0,0,0,2,14
+101,11,Fulham,254,Antonee Robinson,Defender,20,0,0,0,1,6
+101,11,Fulham,256,Kenny Tete,Defender,90,0,0,0,4,15
+101,11,Fulham,257,Calvin Bassey,Defender,90,0,0,0,1,10
+106,11,Ipswich,259,Issa Diop,Defender,90,0,0,0,0,-1
+104,11,Leeds,260,Harry Wilson,Midfielder,1,0,1,0,4,15
+101,11,Fulham,261,Alex Iwobi,Midfielder,69,0,0,0,1,6
+101,11,Fulham,264,Oscar Bobb,Midfielder,76,0,1,0,6,20
+101,11,Fulham,265,Sander Berge,Midfielder,90,0,0,0,4,19
+101,11,Fulham,266,Tom Cairney,Midfielder,7,0,0,0,1,3
+106,11,Ipswich,267,Saša Lukić,Midfielder,90,0,0,0,4,23
+101,11,Fulham,268,Josh King,Midfielder,69,0,0,0,2,8
+101,11,Fulham,269,Ryan Sessegnon,Defender,82,0,0,0,2,2
+101,11,Fulham,271,Rodrigo Muniz Carvalho,Forward,82,1,0,0,8,36
+108,11,Hull,279,Semi Ajayi,Defender,90,0,0,1,6,22
+108,11,Hull,280,Lewie Coyle,Defender,83,0,0,1,6,23
+108,11,Hull,282,Ryan Giles,Defender,23,0,0,0,1,5
+108,11,Hull,286,Mohamed Belloumi,Midfielder,90,0,1,1,7,25
+108,11,Hull,289,Matt Crooks,Midfielder,67,0,0,1,3,6
+108,11,Hull,290,Regan Slater,Midfielder,90,0,0,1,3,23
+108,11,Hull,295,Oli McBurnie,Forward,90,2,0,1,13,67
+106,11,Ipswich,300,Christian Walton,Goalkeeper,90,0,0,0,3,22
+106,11,Ipswich,304,Dara O'Shea,Defender,90,0,0,0,3,6
+106,11,Ipswich,305,Leif Davis,Defender,82,0,0,0,1,4
+106,11,Ipswich,306,Jacob Greaves,Defender,7,0,0,0,1,2
+106,11,Ipswich,308,Darnell Furlong,Defender,90,0,0,0,1,0
+106,11,Ipswich,313,Jack Clarke,Midfielder,34,0,0,0,1,3
+106,11,Ipswich,315,Abdul Fatawu,Midfielder,34,0,0,0,1,8
+106,11,Ipswich,316,Emersonn Correia da Silva,Forward,16,0,0,0,1,2
+104,11,Leeds,329,Joe Rodon,Defender,4,0,0,0,1,3
+104,11,Leeds,330,Jayden Bogle,Defender,85,0,1,0,4,18
+104,11,Leeds,331,Gabriel Gudmundsson,Defender,90,0,0,0,1,1
+104,11,Leeds,332,James Justin,Defender,90,0,0,0,4,22
+104,11,Leeds,334,Tarik Muharemović,Defender,90,0,0,0,2,9
+104,11,Leeds,335,Anton Stach,Midfielder,4,0,0,0,1,3
+104,11,Leeds,336,Noah Okafor,Midfielder,72,2,0,0,15,52
+104,11,Leeds,337,Brenden Aaronson,Midfielder,17,1,0,0,7,26
+104,11,Leeds,338,Ethan Ampadu,Midfielder,90,0,1,0,7,25
+104,11,Leeds,339,Sean Longstaff,Midfielder,90,0,0,0,1,7
+104,11,Leeds,345,Tanaka Ao,Midfielder,85,0,0,0,2,9
+104,11,Leeds,346,Dominic Calvert-Lewin,Forward,90,1,1,0,9,25
+109,11,Liverpool,350,Alisson Becker,Goalkeeper,90,0,0,1,7,29
+109,11,Liverpool,356,Virgil van Dijk,Defender,90,0,0,1,6,24
+109,11,Liverpool,357,Jeremie Frimpong,Defender,12,0,0,0,1,3
+109,11,Liverpool,358,Milos Kerkez,Defender,90,0,0,1,6,31
+109,11,Liverpool,359,Joe Gomez,Defender,5,0,0,0,1,3
+109,11,Liverpool,362,Jeremy Jacquet,Defender,90,0,0,1,6,23
+109,11,Liverpool,366,Florian Wirtz,Midfielder,90,1,1,1,14,69
+109,11,Liverpool,368,Dominik Szoboszlai,Midfielder,90,1,0,1,9,43
+109,11,Liverpool,369,Rio Ngumoha,Midfielder,77,1,1,1,13,52
+109,11,Liverpool,372,Alexis Mac Allister,Midfielder,71,0,0,1,3,17
+109,11,Liverpool,375,Trey Nyoni,Midfielder,18,0,0,0,1,4
+109,11,Liverpool,377,Victor Munoz,Midfielder,18,1,0,0,6,24
+109,11,Liverpool,379,Alexander Isak,Forward,84,0,1,1,5,18
+109,11,Liverpool,381,Lewis Koumas,Midfielder,5,0,0,0,1,3
+101,11,Man City,384,Gianluigi Donnarumma,Goalkeeper,90,0,0,0,2,12
+104,11,Leeds,385,James Trafford,Goalkeeper,90,0,0,0,2,9
+101,11,Man City,387,Nico O'Reilly,Defender,77,0,0,0,2,10
+101,11,Man City,388,Marc Guéhi,Defender,90,0,0,0,2,13
+101,11,Man City,390,Rúben dos Santos Gato Alves Dias,Defender,90,0,0,0,2,4
+101,11,Man City,391,Joško Gvardiol,Defender,12,0,0,0,1,5
+101,11,Man City,393,Abdukodir Khusanov,Defender,90,0,0,0,2,8
+101,11,Man City,398,Phil Foden,Midfielder,69,0,0,0,2,18
+101,11,Man City,399,Rayan Cherki,Midfielder,20,0,0,0,1,8
+101,11,Man City,400,Jérémy Doku,Midfielder,90,0,0,0,2,19
+106,11,Tottenham,401,Omar Marmoush,Forward,26,0,0,0,1,7
+106,11,Tottenham,403,Sávio Moreira de Oliveira,Midfielder,25,0,0,0,1,3
+101,11,Man City,411,Erling Haaland,Forward,90,0,0,0,2,5
+109,11,Man United,412,Senne Lammens,Goalkeeper,90,0,0,0,2,12
+109,11,Man United,415,Patrick Dorgu,Midfielder,64,0,0,0,2,10
+109,11,Man United,416,Matthijs de Ligt,Defender,90,0,0,0,2,-6
+109,11,Man United,417,Diogo Dalot Teixeira,Defender,90,0,0,0,0,2
+109,11,Man United,418,Harry Maguire,Defender,68,0,0,0,3,3
+109,11,Man United,419,Lisandro Martínez,Defender,90,0,0,0,0,-3
+109,11,Man United,420,Leny Yoro,Defender,7,0,0,0,-4,-23
+109,11,Man United,422,Noussair Mazraoui,Defender,25,0,0,0,0,-4
+109,11,Man United,426,Bruno Borges Fernandes,Midfielder,90,0,0,0,2,26
+109,11,Man United,427,Bryan Mbeumo,Midfielder,21,0,0,0,1,7
+109,11,Man United,428,Matheus Santos Carneiro da Cunha,Midfielder,45,0,0,0,1,7
+109,11,Man United,430,Mason Mount,Midfielder,25,0,0,0,1,6
+109,11,Man United,432,Kobbie Mainoo,Midfielder,86,0,0,0,4,17
+109,11,Man United,440,Joshua Zirkzee,Forward,45,0,0,0,1,6
+107,11,Newcastle,445,Malick Thiaw,Defender,90,1,0,0,7,20
+107,11,Newcastle,447,Sven Botman,Defender,1,0,0,0,1,3
+107,11,Newcastle,448,Dan Burn,Defender,90,0,0,0,2,5
+107,11,Newcastle,449,Lewis Hall,Defender,90,0,0,0,1,-1
+107,11,Newcastle,450,Tino Livramento,Defender,45,0,0,0,1,3
+107,11,Arsenal,452,Bruno Guimarães Rodriguez Moura,Midfielder,69,0,0,0,2,3
+107,11,Newcastle,453,Harvey Barnes,Midfielder,90,1,0,0,7,25
+107,11,Newcastle,454,Anthony Elanga,Midfielder,45,0,0,0,1,3
+107,11,Newcastle,456,Jacob Ramsey,Midfielder,45,0,0,0,1,5
+107,11,Newcastle,457,Jacob Murphy,Midfielder,45,0,0,0,1,3
+107,11,Newcastle,459,Lewis Miley,Midfielder,90,0,0,0,2,13
+107,11,Newcastle,460,Joe Willock,Midfielder,82,0,1,0,5,15
+107,11,Newcastle,462,Sean Steur,Midfielder,45,0,0,0,1,2
+107,11,Newcastle,464,Yoane Wissa,Forward,7,0,0,0,1,2
+107,11,Newcastle,465,William Osula,Forward,90,0,1,0,5,18
+103,11,Nott'm Forest,467,Matz Sels,Goalkeeper,90,0,0,0,2,16
+103,11,Nott'm Forest,469,Neco Williams,Defender,71,0,0,0,1,2
+103,11,Nott'm Forest,471,Nikola Milenković,Defender,90,0,0,0,1,6
+103,11,Nott'm Forest,472,Murillo Costa dos Santos,Defender,90,0,0,0,0,0
+103,11,Nott'm Forest,473,Ola Aina,Defender,8,0,0,0,1,3
+103,11,Nott'm Forest,474,Jair Paula da Cunha Filho,Defender,90,0,0,0,1,13
+103,11,Nott'm Forest,478,Luca Netz,Defender,18,0,0,0,1,4
+103,11,Nott'm Forest,480,Morgan Gibbs-White,Midfielder,90,0,0,0,2,16
+101,11,Man City,481,Elliot Anderson,Midfielder,90,1,0,0,10,44
+103,11,Nott'm Forest,483,Dan Ndoye,Midfielder,45,0,0,0,1,1
+103,11,Nott'm Forest,486,James McAtee,Midfielder,71,0,0,0,4,14
+103,11,Nott'm Forest,489,Ryan Yates,Midfielder,45,0,0,0,1,8
+103,11,Nott'm Forest,490,Chris Wood,Forward,18,0,0,0,1,3
+103,11,Nott'm Forest,491,Igor Jesus Maciel da Cruz,Forward,45,0,0,0,1,2
+105,11,Coventry,492,Taiwo Awoniyi,Forward,45,1,0,0,5,27
+106,11,Tottenham,496,Antonín Kinský,Goalkeeper,90,0,0,1,7,28
+106,11,Tottenham,498,Marcos Senesi Barón,Defender,90,0,0,1,8,33
+106,11,Tottenham,499,Pedro Porro Sauceda,Defender,90,0,1,1,11,44
+106,11,Tottenham,502,Andrew Robertson,Defender,11,0,0,0,1,3
+108,11,Brighton,504,Luka Vušković,Defender,90,0,0,0,0,2
+106,11,Tottenham,506,Destiny Udogie,Defender,78,0,0,1,6,27
+106,11,Tottenham,512,Mohammed Kudus,Midfielder,90,0,0,1,2,17
+106,11,Tottenham,515,James Maddison,Midfielder,63,0,0,1,2,10
+106,11,Tottenham,519,Conor Gallagher,Midfielder,90,0,0,1,3,19
+106,11,Tottenham,520,Lucas Bergvall,Midfielder,26,0,0,0,1,6
+106,11,Tottenham,522,Archie Gray,Midfielder,1,0,0,0,1,3
+106,11,Tottenham,525,Mateus Fernandes,Midfielder,90,0,0,1,4,23
+106,11,Tottenham,526,Dominic Solanke-Mitchell,Forward,63,1,0,1,7,39
+102,11,Sunderland,529,Robin Roefs,Goalkeeper,90,0,0,1,11,41
+102,11,Sunderland,533,Nordi Mukiele,Defender,90,0,0,1,8,25
+102,11,Sunderland,534,Trai Hume,Defender,90,0,0,1,5,17
+102,11,Sunderland,536,Reinildo Mandava,Defender,90,0,0,1,6,21
+102,11,Sunderland,539,Luke O'Nien,Defender,90,0,0,1,6,22
+102,11,Sunderland,541,Thomas Meunier,Defender,90,0,0,1,6,21
+102,11,Sunderland,542,Enzo Le Fée,Midfielder,90,0,0,1,3,21
+102,11,Sunderland,545,Noah Sadiki,Midfielder,90,0,0,1,3,9
+102,11,Sunderland,549,Chemsdine Talbi,Midfielder,90,0,0,1,3,9
+102,11,Sunderland,551,Nilson Angulo,Midfielder,13,0,0,0,0,-2
+102,11,Sunderland,553,Wilson Isidor,Forward,76,0,0,1,2,4
+107,11,Arsenal,557,Christos Tzolis,Midfielder,20,0,0,0,1,3
+103,11,Nott'm Forest,558,Xaver Schlager,Midfielder,45,0,0,0,1,7
+106,11,Ipswich,562,Daizen Maeda,Midfielder,55,0,0,0,1,4
+110,11,Brentford,565,Mamadou Sangaré,Midfielder,8,0,0,0,1,3
+103,11,Bournemouth,566,António João Pereira de Albuquerque Tavares da Silva,Defender,90,0,0,1,8,32
+107,11,Newcastle,567,Lukás Hornícek,Goalkeeper,90,0,0,0,1,7
+101,11,Fulham,569,Gonzalo García,Forward,13,0,0,0,1,3
+101,11,Fulham,570,César Palacios,Midfielder,7,0,0,0,1,3
+106,11,Ipswich,571,Florentino Ibrain Morris Luís,Midfielder,34,0,0,0,1,11
+108,11,Hull,572,Konstantinos Tzolakis,Goalkeeper,90,0,0,1,10,44
+108,11,Hull,574,Jens Hjertø-Dahl,Midfielder,22,0,0,0,1,2
+108,11,Hull,576,Elliot Stroud,Midfielder,67,0,0,1,5,13
+109,11,Liverpool,579,Ronald Araujo,Defender,84,0,0,1,6,25
+101,11,Fulham,580,Shea Charles,Midfielder,90,0,0,0,3,17
+102,11,Aston Villa,582,Brian Madjo,Forward,17,0,0,0,1,3
+104,11,Chelsea,583,Pep Chavarría,Defender,72,0,0,0,1,1
+105,11,Coventry,584,Gustavo Hamer,Midfielder,19,0,0,0,1,3
+108,11,Hull,586,Nobel Mendy,Defender,90,0,0,1,5,20
+105,11,Crystal Palace,588,Anan Khalaili,Defender,72,0,0,0,1,7
+108,11,Hull,589,Lucas Gourna-Douath,Midfielder,45,0,1,0,3,19
+106,11,Ipswich,591,Julio Enciso,Midfielder,90,0,0,0,2,17
+106,11,Ipswich,592,Abdoul Ouattara,Defender,55,0,0,0,0,9
+107,11,Newcastle,593,Amar Dedic,Defender,45,0,0,0,0,-4
+102,11,Aston Villa,597,Zion Suzuki,Goalkeeper,90,0,0,1,6,26
+104,11,Leeds,598,Nico Elvedi,Defender,90,0,0,0,4,13
+105,11,Coventry,599,Sidiki Cherif,Forward,45,0,0,0,1,3
+108,11,Brighton,600,Ibrahim Osman,Midfielder,1,0,0,0,1,3
+106,11,Tottenham,601,Luca Williams-Barnett,Midfielder,63,1,1,1,13,45
+102,11,Aston Villa,611,Aaron Wan-Bissaka,Defender,90,0,0,1,8,37
+102,11,Sunderland,613,Jules Ahoka,Midfielder,90,0,0,1,5,12
+101,11,Man City,616,Ayyoub Bouaddi,Midfielder,84,0,0,0,2,17
+108,11,Hull,617,Mohamed-Ali Cho,Midfielder,45,0,0,0,1,6
+102,11,Aston Villa,618,Leon Goretzka,Midfielder,72,0,0,1,2,10
+106,11,Ipswich,619,Exequiel Palacios,Midfielder,55,0,0,0,3,9
+110,11,Brentford,620,El Hadji Malick Diouf,Defender,16,0,0,0,1,5
+109,11,Liverpool,627,Bradley Barcola,Midfielder,71,0,1,1,5,11
+101,11,Man City,628,Allan Andrade Elias,Midfielder,12,0,0,0,1,6
+102,11,Aston Villa,630,Taylor Harwood-Bellis,Defender,90,0,0,1,7,28
+102,11,Aston Villa,631,Ibrahim Mbaye,Midfielder,30,0,0,0,1,8
+101,11,Fulham,635,Hugo Larsson,Midfielder,20,0,0,0,1,3
+108,11,Hull,638,Brooke Norton-Cuffy,Defender,6,0,0,0,1,3
+108,11,Brighton,639,José María Andrés Baixauli,Midfielder,90,0,0,0,1,11
+106,11,Ipswich,640,Zian Flemming,Forward,73,0,0,0,2,13
+104,11,Leeds,641,Melvin Bard,Defender,1,0,0,0,1,3
+108,11,Hull,642,Sorba Thomas,Midfielder,45,0,0,0,1,7
+105,11,Crystal Palace,644,Quinten Timber,Midfielder,72,0,0,0,2,23
+105,11,Crystal Palace,647,Darío Osorio,Midfielder,1,0,0,0,1,3
+101,11,Fulham,650,David Affengruber,Defender,90,0,0,0,4,11
+105,11,Coventry,655,Yann Gboho,Midfielder,69,0,0,0,2,17
+105,11,Coventry,656,Stephen Mfuni,Defender,90,0,0,0,3,15
