@@ -219,3 +219,23 @@ match_id,gameweek,date,team,opponent,venue,goals_for,goals_against,total_shots,s
 109,11,22/11/2026,Liverpool,Man United,Home,4,0,28,11,W
 110,11,23/11/2026,Everton,Brentford,Away,0,4,4,2,L
 110,11,23/11/2026,Brentford,Everton,Home,4,0,21,7,W
+111,12,27/11/2026,Chelsea,Nott'm Forest,Away,2,3,9,3,L
+111,12,27/11/2026,Nott'm Forest,Chelsea,Home,3,2,10,7,W
+112,12,28/11/2026,Coventry,Leeds,Away,0,3,8,3,L
+112,12,28/11/2026,Leeds,Coventry,Home,3,0,22,6,W
+113,12,28/11/2026,Brentford,Man United,Away,4,0,12,4,W
+113,12,28/11/2026,Man United,Brentford,Home,0,4,25,8,L
+114,12,28/11/2026,Aston Villa,Ipswich,Away,2,2,21,8,D
+114,12,28/11/2026,Ipswich,Aston Villa,Home,2,2,14,5,D
+115,12,29/11/2026,Liverpool,Everton,Away,1,1,21,3,D
+115,12,29/11/2026,Everton,Liverpool,Home,1,1,14,4,D
+116,12,29/11/2026,Newcastle,Brighton,Away,1,0,6,2,W
+116,12,29/11/2026,Brighton,Newcastle,Home,0,1,26,8,L
+117,12,29/11/2026,Hull,Crystal Palace,Away,3,2,11,5,W
+117,12,29/11/2026,Crystal Palace,Hull,Home,2,3,9,4,L
+118,12,29/11/2026,Bournemouth,Fulham,Away,2,1,11,6,W
+118,12,29/11/2026,Fulham,Bournemouth,Home,1,2,8,3,L
+119,12,29/11/2026,Tottenham,Sunderland,Away,2,0,10,4,W
+119,12,29/11/2026,Sunderland,Tottenham,Home,0,2,7,1,L
+120,12,29/11/2026,Man City,Arsenal,Away,2,2,15,5,D
+120,12,29/11/2026,Arsenal,Man City,Home,2,2,13,5,D
