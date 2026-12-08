@@ -239,3 +239,43 @@ match_id,gameweek,date,team,opponent,venue,goals_for,goals_against,total_shots,s
 119,12,29/11/2026,Sunderland,Tottenham,Home,0,2,7,1,L
 120,12,29/11/2026,Man City,Arsenal,Away,2,2,15,5,D
 120,12,29/11/2026,Arsenal,Man City,Home,2,2,13,5,D
+121,13,01/12/2026,Ipswich,Coventry,Away,0,2,13,2,L
+121,13,01/12/2026,Coventry,Ipswich,Home,2,0,21,8,W
+122,13,02/12/2026,Crystal Palace,Chelsea,Away,1,2,9,2,L
+122,13,02/12/2026,Chelsea,Crystal Palace,Home,2,1,24,10,W
+123,13,02/12/2026,Nott'm Forest,Hull,Away,1,1,12,4,D
+123,13,02/12/2026,Hull,Nott'm Forest,Home,1,1,17,6,D
+124,13,02/12/2026,Sunderland,Liverpool,Away,1,2,10,2,L
+124,13,02/12/2026,Liverpool,Sunderland,Home,2,1,27,7,W
+125,13,02/12/2026,Leeds,Man City,Away,0,2,9,1,L
+125,13,02/12/2026,Man City,Leeds,Home,2,0,11,3,W
+126,13,02/12/2026,Everton,Aston Villa,Away,1,2,14,3,L
+126,13,02/12/2026,Aston Villa,Everton,Home,2,1,14,4,W
+127,13,02/12/2026,Brighton,Bournemouth,Away,0,0,15,3,D
+127,13,02/12/2026,Bournemouth,Brighton,Home,0,0,13,4,D
+128,13,02/12/2026,Arsenal,Brentford,Away,1,1,17,6,D
+128,13,02/12/2026,Brentford,Arsenal,Home,1,1,13,4,D
+129,13,02/12/2026,Man United,Newcastle,Away,1,2,13,3,L
+129,13,02/12/2026,Newcastle,Man United,Home,2,1,12,5,W
+130,13,03/12/2026,Fulham,Tottenham,Away,1,1,9,2,D
+130,13,03/12/2026,Tottenham,Fulham,Home,1,1,12,1,D
+131,14,05/12/2026,Liverpool,Chelsea,Away,0,3,9,2,L
+131,14,05/12/2026,Chelsea,Liverpool,Home,3,0,23,10,W
+132,14,05/12/2026,Crystal Palace,Aston Villa,Away,3,3,5,4,D
+132,14,05/12/2026,Aston Villa,Crystal Palace,Home,3,3,22,7,D
+133,14,05/12/2026,Hull,Bournemouth,Away,2,0,6,4,W
+133,14,05/12/2026,Bournemouth,Hull,Home,0,2,24,8,L
+134,14,05/12/2026,Ipswich,Leeds,Away,1,2,6,1,L
+134,14,05/12/2026,Leeds,Ipswich,Home,2,1,10,3,W
+135,14,05/12/2026,Coventry,Man United,Away,1,3,10,6,L
+135,14,05/12/2026,Man United,Coventry,Home,3,1,25,10,W
+136,14,05/12/2026,Brighton,Nott'm Forest,Away,0,0,16,1,D
+136,14,05/12/2026,Nott'm Forest,Brighton,Home,0,0,14,2,D
+137,14,05/12/2026,Man City,Brentford,Away,1,1,17,7,D
+137,14,05/12/2026,Brentford,Man City,Home,1,1,14,4,D
+138,14,06/12/2026,Fulham,Everton,Away,2,2,15,6,D
+138,14,06/12/2026,Everton,Fulham,Home,2,2,20,6,D
+139,14,06/12/2026,Sunderland,Newcastle,Away,1,0,5,3,W
+139,14,06/12/2026,Newcastle,Sunderland,Home,0,1,20,4,L
+140,14,06/12/2026,Arsenal,Tottenham,Away,1,1,10,4,D
+140,14,06/12/2026,Tottenham,Arsenal,Home,1,1,13,4,D
