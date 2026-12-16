@@ -279,3 +279,23 @@ match_id,gameweek,date,team,opponent,venue,goals_for,goals_against,total_shots,s
 139,14,06/12/2026,Newcastle,Sunderland,Home,0,1,20,4,L
 140,14,06/12/2026,Arsenal,Tottenham,Away,1,1,10,4,D
 140,14,06/12/2026,Tottenham,Arsenal,Home,1,1,13,4,D
+141,15,12/12/2026,Brentford,Fulham,Away,2,0,13,4,W
+141,15,12/12/2026,Fulham,Brentford,Home,0,2,22,7,L
+142,15,12/12/2026,Newcastle,Ipswich,Away,3,0,12,3,W
+142,15,12/12/2026,Ipswich,Newcastle,Home,0,3,13,2,L
+143,15,12/12/2026,Leeds,Liverpool,Away,0,0,12,1,D
+143,15,12/12/2026,Liverpool,Leeds,Home,0,0,18,7,D
+144,15,12/12/2026,Chelsea,Man City,Away,3,3,7,3,D
+144,15,12/12/2026,Man City,Chelsea,Home,3,3,15,6,D
+145,15,13/12/2026,Bournemouth,Arsenal,Away,1,4,18,3,L
+145,15,13/12/2026,Arsenal,Bournemouth,Home,4,1,13,8,W
+146,15,13/12/2026,Everton,Brighton,Away,1,2,13,3,L
+146,15,13/12/2026,Brighton,Everton,Home,2,1,18,6,W
+147,15,13/12/2026,Nott'm Forest,Sunderland,Away,2,2,13,5,D
+147,15,13/12/2026,Sunderland,Nott'm Forest,Home,2,2,13,3,D
+148,15,13/12/2026,Aston Villa,Coventry,Away,6,0,17,8,W
+148,15,13/12/2026,Coventry,Aston Villa,Home,0,6,14,0,L
+149,15,13/12/2026,Man United,Crystal Palace,Away,1,2,25,8,L
+149,15,13/12/2026,Crystal Palace,Man United,Home,2,1,9,4,W
+150,15,14/12/2026,Tottenham,Hull,Away,0,2,21,6,L
+150,15,14/12/2026,Hull,Tottenham,Home,2,0,11,5,W
