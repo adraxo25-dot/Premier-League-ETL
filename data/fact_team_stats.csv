@@ -299,3 +299,23 @@ match_id,gameweek,date,team,opponent,venue,goals_for,goals_against,total_shots,s
 149,15,13/12/2026,Crystal Palace,Man United,Home,2,1,9,4,W
 150,15,14/12/2026,Tottenham,Hull,Away,0,2,21,6,L
 150,15,14/12/2026,Hull,Tottenham,Home,2,0,11,5,W
+151,16,19/12/2026,Newcastle,Brentford,Away,4,1,19,10,W
+151,16,19/12/2026,Brentford,Newcastle,Home,1,4,16,3,L
+152,16,19/12/2026,Coventry,Bournemouth,Away,1,1,7,3,D
+152,16,19/12/2026,Bournemouth,Coventry,Home,1,1,22,8,D
+153,16,19/12/2026,Fulham,Leeds,Away,0,3,5,2,L
+153,16,19/12/2026,Leeds,Fulham,Home,3,0,15,7,W
+154,16,19/12/2026,Hull,Man City,Away,1,2,6,4,L
+154,16,19/12/2026,Man City,Hull,Home,2,1,25,5,W
+155,16,19/12/2026,Tottenham,Liverpool,Away,1,2,18,7,L
+155,16,19/12/2026,Liverpool,Tottenham,Home,2,1,21,7,W
+156,16,20/12/2026,Ipswich,Brighton,Away,0,4,6,4,L
+156,16,20/12/2026,Brighton,Ipswich,Home,4,0,26,9,W
+157,16,20/12/2026,Everton,Nott'm Forest,Away,1,2,8,3,L
+157,16,20/12/2026,Nott'm Forest,Everton,Home,2,1,18,5,W
+158,16,20/12/2026,Crystal Palace,Sunderland,Away,2,2,7,4,D
+158,16,20/12/2026,Sunderland,Crystal Palace,Home,2,2,16,5,D
+159,16,20/12/2026,Man United,Arsenal,Away,2,3,16,6,L
+159,16,20/12/2026,Arsenal,Man United,Home,3,2,11,6,W
+160,16,21/12/2026,Aston Villa,Chelsea,Away,2,0,8,3,W
+160,16,21/12/2026,Chelsea,Aston Villa,Home,0,2,19,5,L
