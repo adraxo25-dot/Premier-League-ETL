@@ -319,3 +319,23 @@ match_id,gameweek,date,team,opponent,venue,goals_for,goals_against,total_shots,s
 159,16,20/12/2026,Arsenal,Man United,Home,3,2,11,6,W
 160,16,21/12/2026,Aston Villa,Chelsea,Away,2,0,8,3,W
 160,16,21/12/2026,Chelsea,Aston Villa,Home,0,2,19,5,L
+161,17,26/12/2026,Leeds,Aston Villa,Away,0,2,9,4,L
+161,17,26/12/2026,Aston Villa,Leeds,Home,2,0,19,6,W
+162,17,26/12/2026,Sunderland,Everton,Away,2,0,11,5,W
+162,17,26/12/2026,Everton,Sunderland,Home,0,2,18,2,L
+163,17,26/12/2026,Brighton,Fulham,Away,4,0,21,8,W
+163,17,26/12/2026,Fulham,Brighton,Home,0,4,4,3,L
+164,17,26/12/2026,Brentford,Ipswich,Away,0,0,13,1,D
+164,17,26/12/2026,Ipswich,Brentford,Home,0,0,11,1,D
+165,17,26/12/2026,Bournemouth,Tottenham,Away,0,1,11,3,L
+165,17,26/12/2026,Tottenham,Bournemouth,Home,1,0,14,4,W
+166,17,26/12/2026,Liverpool,Hull,Away,1,1,21,7,D
+166,17,26/12/2026,Hull,Liverpool,Home,1,1,11,3,D
+167,17,26/12/2026,Man City,Newcastle,Away,2,1,12,6,W
+167,17,26/12/2026,Newcastle,Man City,Home,1,2,12,5,L
+168,17,27/12/2026,Chelsea,Coventry,Away,3,1,13,4,W
+168,17,27/12/2026,Coventry,Chelsea,Home,1,3,11,4,L
+169,17,27/12/2026,Nott'm Forest,Man United,Away,0,2,13,4,L
+169,17,27/12/2026,Man United,Nott'm Forest,Home,2,0,16,3,W
+170,17,27/12/2026,Arsenal,Crystal Palace,Away,1,1,9,7,D
+170,17,27/12/2026,Crystal Palace,Arsenal,Home,1,1,6,1,D
